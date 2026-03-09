@@ -182,13 +182,14 @@ npx ts-node client/cli.ts complete <QUEUE_PDA> 1
 
 ## Devnet Deployment
 
-> **Program ID:** `BJvGHPHA7gB83dgFM7XR7hXaemJrsr7z3z5PWKD7guoP`
+> **Program ID:** [`BJvGHPHA7gB83dgFM7XR7hXaemJrsr7z3z5PWKD7guoP`](https://explorer.solana.com/address/BJvGHPHA7gB83dgFM7XR7hXaemJrsr7z3z5PWKD7guoP?cluster=devnet)
 >
-> **Transaction links** *(updated after deploy)*:
-> - Deploy TX: *(pending)*
-> - Init queue: *(pending)*
-> - Enqueue: *(pending)*
-> - Dequeue + Complete: *(pending)*
+> **Transaction links:**
+> - Deploy: [`5FavZjb...`](https://explorer.solana.com/tx/5FavZjb4qhXK7yNZU7UtwzKghfmt1YnwBrSJPgYjDhpVTCxutvEZAfmdoGrbhZsSHuUeFf9rs3A9emDyMbQzdPXN?cluster=devnet)
+> - Init queue: [`3ftW2Yt...`](https://explorer.solana.com/tx/3ftW2Yt6X5p5qXEdd6VDTD3PF5LBMZLJygvGBSXkKz35e3qTMsJMtMcayMKpSBjuwq68cCzKdg5YNQuGWzgbUmQh?cluster=devnet)
+> - Enqueue (priority 9): [`4XwXLnC...`](https://explorer.solana.com/tx/4XwXLnCSYLNAg2imA8bJf1ozyDyE3HPZnM5N4Khcrogrr8SbahihRqnRqVRoHxLYWyzMFTB2bBhycah5mKE2uAXm?cluster=devnet)
+> - Dequeue (highest priority): [`kq6pdEj...`](https://explorer.solana.com/tx/kq6pdEjkinZnck5ShLdFVCAhJ1ngoF7VnWDozokhHoe2vU82oPCWNfnsy1GW336r5EM6wHxRppGBWQ7Nw6S8B4k?cluster=devnet)
+> - Complete job: [`3X7XpDD...`](https://explorer.solana.com/tx/3X7XpDDrnzGPjgtMjuZtHqz2E5Ww5iCjCzi2VA4iwUYr2XedHVq3sBoiLqT2TBPmgRUMCSxxZLaAhd5tYBZNDiK7?cluster=devnet)
 
 ---
 
